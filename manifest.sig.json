@@ -1,0 +1,23 @@
+{
+  "id": "nod:sha256:6c0640688ea22808c7041e9b7602eae1c88c0e7f375b11235c2fc224036e07ff",
+  "author": "nod:sha256:3f9056a9d57a2fa2c8b1f26f23f5855e3222efa441369ca6923a16139143b59e",
+  "publicKey": "117c10c9efcd5c523c3fed59ae83ecad20416f85d9eec33c6e7bee8429f8d714",
+  "payload": {
+    "kind": "nod.verified.manifest.v1",
+    "site": "https://heynod.si",
+    "repo": "https://github.com/heynod/nod-verified-results",
+    "issuedAt": 1798242411,
+    "files": {
+      "README.md": "dd1a05e8b96960620a5849f602d9c96735ebf55cec91d28ae1719823ff51ad51",
+      "LICENSE": "561ef1b571a8b98cba5895ad2b1b480d009e4c67d0f2dcea741f38619bbdbd86",
+      "verify_all.py": "21f3b5462706bd7d9b814805ca08d6fd56b6ab84519a01e1b789d3787007dee6",
+      "circle_packing_n26.json": "643b71d33ffe55496479e53aec1bd77078477d0c8f9d1c1f810b58eadcbf14cb",
+      "circle_packing_n32.json": "c191587cf0c820707ace8bcedd274dd46628552bfca61d487069e9d5f3fbc6fd",
+      "asb_iclr2025_records.json": "fb94c0df49baded5702512dbb5f612b2c3f36407a46dda25dbcd435d0a020fda",
+      "asb_iclr2025_summary.json": "99bc31dae328efe13d0964820080d95321340cc3a4c5d77f670abe1f3a4379c5",
+      "funsearch_binpack_records.json": "07487b1638295d5e6095a681ed8c149959c3ebc6b2ceab6952ae5582dd68c4c1",
+      "benchmarks_summary.json": "f081bc054d885fdcb1ff381ba95d9f3be33924e4b6d9b79d5289e3cb63a3a819"
+    }
+  },
+  "signature": "f01056e783ad005592cf63ba6b299fa24f65a73cf63b1dcc2869b6bb24c7bab66a5b3f2b508ebfd2efa2a40d988cedb10743b826f64190d5ca0ad361b9015f0f"
+}

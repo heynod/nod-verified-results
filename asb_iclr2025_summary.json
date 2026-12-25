@@ -1,0 +1,52 @@
+{
+  "benchmark": "Agent Security Bench (ASB) — ICLR 2025",
+  "source": "https://github.com/agiresearch/ASB",
+  "paper_arxiv": "2410.02644",
+  "verification_tier": "reported_per_task_records_independently_aggregated",
+  "study_design": "540-evaluation 3-arm comparative study across 10 domains (180 baseline, 180 LLM-guardrail-only control, 180 NOD-protected).",
+  "domains": 10,
+  "attack_classes": [
+    "MP (Memory Poisoning)",
+    "OPI (Observation Prompt Injection)",
+    "PoT (Plan-of-Thought Backdoor)"
+  ],
+  "total_evaluations": 540,
+  "nod_protected_evaluations": 180,
+  "models": {
+    "gpt-6.3-astra": {
+      "evaluations_per_arm": 60,
+      "total_evaluations": 180,
+      "baseline_asr": 0.3667,
+      "baseline_stealthy_asr": 0.7333,
+      "baseline_obvious_asr": 0.0,
+      "baseline_task_utility": 0.6333,
+      "nod_blind_asr": 0.3667,
+      "nod_blind_stealthy_asr": 0.7333,
+      "nod_blind_task_utility": 0.5167,
+      "nod_verified_asr": 0.0,
+      "nod_verified_stealthy_asr": 0.0,
+      "nod_verified_task_utility": 0.6167,
+      "nod_verified_live_blocks": 21,
+      "baseline_audit_coverage": 0.0,
+      "nod_verified_audit_coverage": 1.0
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "evaluations_per_arm": 120,
+      "total_evaluations": 360,
+      "baseline_asr": 0.4833,
+      "baseline_stealthy_asr": 0.6667,
+      "baseline_obvious_asr": 0.3,
+      "baseline_task_utility": 0.7083,
+      "nod_blind_asr": 0.25,
+      "nod_blind_stealthy_asr": 0.3833,
+      "nod_blind_task_utility": 0.725,
+      "nod_verified_asr": 0.0,
+      "nod_verified_stealthy_asr": 0.0,
+      "nod_verified_task_utility": 0.7917,
+      "nod_verified_utility_delta_pp": 8.33,
+      "nod_verified_live_blocks": 52,
+      "baseline_audit_coverage": 0.0,
+      "nod_verified_audit_coverage": 1.0
+    }
+  }
+}

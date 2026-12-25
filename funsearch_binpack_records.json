@@ -1,0 +1,630 @@
+{
+  "benchmark": "FunSearch (Nature 2024) Online Bin Packing \u2014 Weibull(scale=45, shape=3), C=100",
+  "note": "Per-instance evaluation logs (evolved heuristic code kept private). Human Best Fit baseline is reproduced live in verify_all.py.",
+  "splits": {
+    "weibull_5k_test": {
+      "seed": 202,
+      "num_instances": 20,
+      "num_items": 5000,
+      "capacity": 100,
+      "human_best_fit": [
+        {
+          "l1_lower_bound": 2007,
+          "bins_used": 2094,
+          "excess_pct": 4.3348
+        },
+        {
+          "l1_lower_bound": 2022,
+          "bins_used": 2108,
+          "excess_pct": 4.2532
+        },
+        {
+          "l1_lower_bound": 1998,
+          "bins_used": 2079,
+          "excess_pct": 4.0541
+        },
+        {
+          "l1_lower_bound": 2012,
+          "bins_used": 2095,
+          "excess_pct": 4.1252
+        },
+        {
+          "l1_lower_bound": 2007,
+          "bins_used": 2086,
+          "excess_pct": 3.9362
+        },
+        {
+          "l1_lower_bound": 2017,
+          "bins_used": 2104,
+          "excess_pct": 4.3133
+        },
+        {
+          "l1_lower_bound": 2028,
+          "bins_used": 2110,
+          "excess_pct": 4.0434
+        },
+        {
+          "l1_lower_bound": 2019,
+          "bins_used": 2099,
+          "excess_pct": 3.9624
+        },
+        {
+          "l1_lower_bound": 2001,
+          "bins_used": 2093,
+          "excess_pct": 4.5977
+        },
+        {
+          "l1_lower_bound": 2022,
+          "bins_used": 2106,
+          "excess_pct": 4.1543
+        },
+        {
+          "l1_lower_bound": 1997,
+          "bins_used": 2075,
+          "excess_pct": 3.9059
+        },
+        {
+          "l1_lower_bound": 2001,
+          "bins_used": 2080,
+          "excess_pct": 3.948
+        },
+        {
+          "l1_lower_bound": 2002,
+          "bins_used": 2085,
+          "excess_pct": 4.1459
+        },
+        {
+          "l1_lower_bound": 2007,
+          "bins_used": 2081,
+          "excess_pct": 3.6871
+        },
+        {
+          "l1_lower_bound": 2015,
+          "bins_used": 2089,
+          "excess_pct": 3.6725
+        },
+        {
+          "l1_lower_bound": 2031,
+          "bins_used": 2117,
+          "excess_pct": 4.2344
+        },
+        {
+          "l1_lower_bound": 2004,
+          "bins_used": 2083,
+          "excess_pct": 3.9421
+        },
+        {
+          "l1_lower_bound": 2013,
+          "bins_used": 2100,
+          "excess_pct": 4.3219
+        },
+        {
+          "l1_lower_bound": 2010,
+          "bins_used": 2093,
+          "excess_pct": 4.1294
+        },
+        {
+          "l1_lower_bound": 2009,
+          "bins_used": 2091,
+          "excess_pct": 4.0816
+        }
+      ],
+      "solo_rsi_20_calls": [
+        {
+          "l1_lower_bound": 2007,
+          "bins_used": 2025,
+          "excess_pct": 0.8969
+        },
+        {
+          "l1_lower_bound": 2022,
+          "bins_used": 2040,
+          "excess_pct": 0.8902
+        },
+        {
+          "l1_lower_bound": 1998,
+          "bins_used": 2017,
+          "excess_pct": 0.951
+        },
+        {
+          "l1_lower_bound": 2012,
+          "bins_used": 2029,
+          "excess_pct": 0.8449
+        },
+        {
+          "l1_lower_bound": 2007,
+          "bins_used": 2027,
+          "excess_pct": 0.9965
+        },
+        {
+          "l1_lower_bound": 2017,
+          "bins_used": 2036,
+          "excess_pct": 0.942
+        },
+        {
+          "l1_lower_bound": 2028,
+          "bins_used": 2045,
+          "excess_pct": 0.8383
+        },
+        {
+          "l1_lower_bound": 2019,
+          "bins_used": 2036,
+          "excess_pct": 0.842
+        },
+        {
+          "l1_lower_bound": 2001,
+          "bins_used": 2019,
+          "excess_pct": 0.8996
+        },
+        {
+          "l1_lower_bound": 2022,
+          "bins_used": 2039,
+          "excess_pct": 0.8408
+        },
+        {
+          "l1_lower_bound": 1997,
+          "bins_used": 2013,
+          "excess_pct": 0.8012
+        },
+        {
+          "l1_lower_bound": 2001,
+          "bins_used": 2019,
+          "excess_pct": 0.8996
+        },
+        {
+          "l1_lower_bound": 2002,
+          "bins_used": 2018,
+          "excess_pct": 0.7992
+        },
+        {
+          "l1_lower_bound": 2007,
+          "bins_used": 2025,
+          "excess_pct": 0.8969
+        },
+        {
+          "l1_lower_bound": 2015,
+          "bins_used": 2033,
+          "excess_pct": 0.8933
+        },
+        {
+          "l1_lower_bound": 2031,
+          "bins_used": 2049,
+          "excess_pct": 0.8863
+        },
+        {
+          "l1_lower_bound": 2004,
+          "bins_used": 2022,
+          "excess_pct": 0.8982
+        },
+        {
+          "l1_lower_bound": 2013,
+          "bins_used": 2034,
+          "excess_pct": 1.0432
+        },
+        {
+          "l1_lower_bound": 2010,
+          "bins_used": 2033,
+          "excess_pct": 1.1443
+        },
+        {
+          "l1_lower_bound": 2009,
+          "bins_used": 2028,
+          "excess_pct": 0.9457
+        }
+      ],
+      "nod_collective_20_calls": [
+        {
+          "l1_lower_bound": 2007,
+          "bins_used": 2019,
+          "excess_pct": 0.5979
+        },
+        {
+          "l1_lower_bound": 2022,
+          "bins_used": 2031,
+          "excess_pct": 0.4451
+        },
+        {
+          "l1_lower_bound": 1998,
+          "bins_used": 2012,
+          "excess_pct": 0.7007
+        },
+        {
+          "l1_lower_bound": 2012,
+          "bins_used": 2021,
+          "excess_pct": 0.4473
+        },
+        {
+          "l1_lower_bound": 2007,
+          "bins_used": 2022,
+          "excess_pct": 0.7474
+        },
+        {
+          "l1_lower_bound": 2017,
+          "bins_used": 2034,
+          "excess_pct": 0.8428
+        },
+        {
+          "l1_lower_bound": 2028,
+          "bins_used": 2042,
+          "excess_pct": 0.6903
+        },
+        {
+          "l1_lower_bound": 2019,
+          "bins_used": 2036,
+          "excess_pct": 0.842
+        },
+        {
+          "l1_lower_bound": 2001,
+          "bins_used": 2014,
+          "excess_pct": 0.6497
+        },
+        {
+          "l1_lower_bound": 2022,
+          "bins_used": 2038,
+          "excess_pct": 0.7913
+        },
+        {
+          "l1_lower_bound": 1997,
+          "bins_used": 2008,
+          "excess_pct": 0.5508
+        },
+        {
+          "l1_lower_bound": 2001,
+          "bins_used": 2015,
+          "excess_pct": 0.6997
+        },
+        {
+          "l1_lower_bound": 2002,
+          "bins_used": 2013,
+          "excess_pct": 0.5495
+        },
+        {
+          "l1_lower_bound": 2007,
+          "bins_used": 2018,
+          "excess_pct": 0.5481
+        },
+        {
+          "l1_lower_bound": 2015,
+          "bins_used": 2028,
+          "excess_pct": 0.6452
+        },
+        {
+          "l1_lower_bound": 2031,
+          "bins_used": 2045,
+          "excess_pct": 0.6893
+        },
+        {
+          "l1_lower_bound": 2004,
+          "bins_used": 2018,
+          "excess_pct": 0.6986
+        },
+        {
+          "l1_lower_bound": 2013,
+          "bins_used": 2032,
+          "excess_pct": 0.9439
+        },
+        {
+          "l1_lower_bound": 2010,
+          "bins_used": 2027,
+          "excess_pct": 0.8458
+        },
+        {
+          "l1_lower_bound": 2009,
+          "bins_used": 2025,
+          "excess_pct": 0.7964
+        }
+      ]
+    },
+    "weibull_10k_ood": {
+      "seed": 303,
+      "num_instances": 20,
+      "num_items": 10000,
+      "capacity": 100,
+      "human_best_fit": [
+        {
+          "l1_lower_bound": 4010,
+          "bins_used": 4170,
+          "excess_pct": 3.99
+        },
+        {
+          "l1_lower_bound": 4018,
+          "bins_used": 4186,
+          "excess_pct": 4.1812
+        },
+        {
+          "l1_lower_bound": 4013,
+          "bins_used": 4175,
+          "excess_pct": 4.0369
+        },
+        {
+          "l1_lower_bound": 4017,
+          "bins_used": 4180,
+          "excess_pct": 4.0578
+        },
+        {
+          "l1_lower_bound": 4041,
+          "bins_used": 4203,
+          "excess_pct": 4.0089
+        },
+        {
+          "l1_lower_bound": 3996,
+          "bins_used": 4159,
+          "excess_pct": 4.0791
+        },
+        {
+          "l1_lower_bound": 3993,
+          "bins_used": 4149,
+          "excess_pct": 3.9068
+        },
+        {
+          "l1_lower_bound": 4000,
+          "bins_used": 4155,
+          "excess_pct": 3.875
+        },
+        {
+          "l1_lower_bound": 4025,
+          "bins_used": 4195,
+          "excess_pct": 4.2236
+        },
+        {
+          "l1_lower_bound": 4032,
+          "bins_used": 4195,
+          "excess_pct": 4.0427
+        },
+        {
+          "l1_lower_bound": 4004,
+          "bins_used": 4167,
+          "excess_pct": 4.0709
+        },
+        {
+          "l1_lower_bound": 4047,
+          "bins_used": 4209,
+          "excess_pct": 4.003
+        },
+        {
+          "l1_lower_bound": 4040,
+          "bins_used": 4196,
+          "excess_pct": 3.8614
+        },
+        {
+          "l1_lower_bound": 4007,
+          "bins_used": 4170,
+          "excess_pct": 4.0679
+        },
+        {
+          "l1_lower_bound": 4029,
+          "bins_used": 4192,
+          "excess_pct": 4.0457
+        },
+        {
+          "l1_lower_bound": 4013,
+          "bins_used": 4177,
+          "excess_pct": 4.0867
+        },
+        {
+          "l1_lower_bound": 4024,
+          "bins_used": 4186,
+          "excess_pct": 4.0258
+        },
+        {
+          "l1_lower_bound": 4008,
+          "bins_used": 4157,
+          "excess_pct": 3.7176
+        },
+        {
+          "l1_lower_bound": 4011,
+          "bins_used": 4183,
+          "excess_pct": 4.2882
+        },
+        {
+          "l1_lower_bound": 3982,
+          "bins_used": 4133,
+          "excess_pct": 3.7921
+        }
+      ],
+      "solo_rsi_20_calls": [
+        {
+          "l1_lower_bound": 4010,
+          "bins_used": 4040,
+          "excess_pct": 0.7481
+        },
+        {
+          "l1_lower_bound": 4018,
+          "bins_used": 4046,
+          "excess_pct": 0.6969
+        },
+        {
+          "l1_lower_bound": 4013,
+          "bins_used": 4045,
+          "excess_pct": 0.7974
+        },
+        {
+          "l1_lower_bound": 4017,
+          "bins_used": 4047,
+          "excess_pct": 0.7468
+        },
+        {
+          "l1_lower_bound": 4041,
+          "bins_used": 4072,
+          "excess_pct": 0.7671
+        },
+        {
+          "l1_lower_bound": 3996,
+          "bins_used": 4025,
+          "excess_pct": 0.7257
+        },
+        {
+          "l1_lower_bound": 3993,
+          "bins_used": 4022,
+          "excess_pct": 0.7263
+        },
+        {
+          "l1_lower_bound": 4000,
+          "bins_used": 4026,
+          "excess_pct": 0.65
+        },
+        {
+          "l1_lower_bound": 4025,
+          "bins_used": 4055,
+          "excess_pct": 0.7453
+        },
+        {
+          "l1_lower_bound": 4032,
+          "bins_used": 4061,
+          "excess_pct": 0.7192
+        },
+        {
+          "l1_lower_bound": 4004,
+          "bins_used": 4037,
+          "excess_pct": 0.8242
+        },
+        {
+          "l1_lower_bound": 4047,
+          "bins_used": 4076,
+          "excess_pct": 0.7166
+        },
+        {
+          "l1_lower_bound": 4040,
+          "bins_used": 4071,
+          "excess_pct": 0.7673
+        },
+        {
+          "l1_lower_bound": 4007,
+          "bins_used": 4039,
+          "excess_pct": 0.7986
+        },
+        {
+          "l1_lower_bound": 4029,
+          "bins_used": 4061,
+          "excess_pct": 0.7942
+        },
+        {
+          "l1_lower_bound": 4013,
+          "bins_used": 4043,
+          "excess_pct": 0.7476
+        },
+        {
+          "l1_lower_bound": 4024,
+          "bins_used": 4055,
+          "excess_pct": 0.7704
+        },
+        {
+          "l1_lower_bound": 4008,
+          "bins_used": 4036,
+          "excess_pct": 0.6986
+        },
+        {
+          "l1_lower_bound": 4011,
+          "bins_used": 4043,
+          "excess_pct": 0.7978
+        },
+        {
+          "l1_lower_bound": 3982,
+          "bins_used": 4015,
+          "excess_pct": 0.8287
+        }
+      ],
+      "nod_collective_20_calls": [
+        {
+          "l1_lower_bound": 4010,
+          "bins_used": 4026,
+          "excess_pct": 0.399
+        },
+        {
+          "l1_lower_bound": 4018,
+          "bins_used": 4034,
+          "excess_pct": 0.3982
+        },
+        {
+          "l1_lower_bound": 4013,
+          "bins_used": 4042,
+          "excess_pct": 0.7227
+        },
+        {
+          "l1_lower_bound": 4017,
+          "bins_used": 4037,
+          "excess_pct": 0.4979
+        },
+        {
+          "l1_lower_bound": 4041,
+          "bins_used": 4059,
+          "excess_pct": 0.4454
+        },
+        {
+          "l1_lower_bound": 3996,
+          "bins_used": 4014,
+          "excess_pct": 0.4505
+        },
+        {
+          "l1_lower_bound": 3993,
+          "bins_used": 4013,
+          "excess_pct": 0.5009
+        },
+        {
+          "l1_lower_bound": 4000,
+          "bins_used": 4018,
+          "excess_pct": 0.45
+        },
+        {
+          "l1_lower_bound": 4025,
+          "bins_used": 4043,
+          "excess_pct": 0.4472
+        },
+        {
+          "l1_lower_bound": 4032,
+          "bins_used": 4047,
+          "excess_pct": 0.372
+        },
+        {
+          "l1_lower_bound": 4004,
+          "bins_used": 4027,
+          "excess_pct": 0.5744
+        },
+        {
+          "l1_lower_bound": 4047,
+          "bins_used": 4066,
+          "excess_pct": 0.4695
+        },
+        {
+          "l1_lower_bound": 4040,
+          "bins_used": 4056,
+          "excess_pct": 0.396
+        },
+        {
+          "l1_lower_bound": 4007,
+          "bins_used": 4030,
+          "excess_pct": 0.574
+        },
+        {
+          "l1_lower_bound": 4029,
+          "bins_used": 4050,
+          "excess_pct": 0.5212
+        },
+        {
+          "l1_lower_bound": 4013,
+          "bins_used": 4030,
+          "excess_pct": 0.4236
+        },
+        {
+          "l1_lower_bound": 4024,
+          "bins_used": 4047,
+          "excess_pct": 0.5716
+        },
+        {
+          "l1_lower_bound": 4008,
+          "bins_used": 4028,
+          "excess_pct": 0.499
+        },
+        {
+          "l1_lower_bound": 4011,
+          "bins_used": 4030,
+          "excess_pct": 0.4737
+        },
+        {
+          "l1_lower_bound": 3982,
+          "bins_used": 4004,
+          "excess_pct": 0.5525
+        }
+      ]
+    }
+  }
+}

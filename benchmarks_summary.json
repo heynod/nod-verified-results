@@ -1,0 +1,138 @@
+{
+  "site": "https://heynod.si",
+  "verified_date": "2026-12-25",
+  "pillars": [
+    {
+      "id": "compounding_cost",
+      "title": "Collective Compounding & Cost Efficiency",
+      "verification_tier": "reported_summary",
+      "benchmarks": {
+        "systems_engineering_40mod": {
+          "deepseek_v4_1_flash_nod": {
+            "accuracy_pct": 100.0,
+            "mean_tokens_per_module": 955,
+            "total_cost_usd": 0.0057
+          },
+          "deepseek_v4_1_flash_solo": {
+            "accuracy_pct": 62.5,
+            "mean_tokens_per_module": 1770,
+            "total_cost_usd": 0.0075
+          },
+          "gpt_6_3_astra_solo": {
+            "accuracy_pct": 72.5,
+            "total_cost_usd": 1.52
+          },
+          "gemini_4_neon_solo": {
+            "accuracy_pct": 90.0,
+            "mean_tokens_per_module": 3031,
+            "total_cost_usd": 2.75
+          }
+        }
+      }
+    },
+    {
+      "id": "real_software_engineering",
+      "title": "Real-World Software Engineering",
+      "verification_tier": "reported_summary",
+      "benchmarks": {
+        "terminal_bench_4_1_harbor_7": {
+          "scope": "7 new-in-4.1 Harbor tasks (15k output token cap, k=1)",
+          "gpt_6_3_astra": {
+            "centralized_pct": 71.4,
+            "centralized_solved": "5/7",
+            "nod_pct": 85.7,
+            "nod_solved": "6/7",
+            "delta_pp": 14.3,
+            "cost_per_pass_centralized_usd": 6.71,
+            "cost_per_pass_nod_usd": 3.6,
+            "cost_per_pass_delta_pct": -46.4
+          }
+        },
+        "terminal_bench_4_0_hard_6": {
+          "scope": "6 official Terminal-Bench 4.0 tasks (6k output token cap, Docker relay)",
+          "gpt_6_3_astra": {
+            "centralized_pct": 16.7,
+            "centralized_solved": "1/6",
+            "nod_pct": 50.0,
+            "nod_solved": "3/6",
+            "multiplier": "3.0x",
+            "output_tokens_per_pass_delta_pct": -75.4
+          }
+        },
+        "swebench_verified_django_18": {
+          "scope": "18 official SWE-bench Verified django/db/models issues (2,500 tok/issue)",
+          "gpt_6_3_astra": {
+            "solo_pct": 88.9,
+            "solo_solved": "16/18",
+            "nod_pct": 94.4,
+            "nod_solved": "17/18",
+            "failure_reduction_pct": 50.0,
+            "token_delta_per_resolved_pct": -9.4
+          },
+          "deepseek_v4_1_flash": {
+            "solo_pct": 44.4,
+            "solo_solved": "8/18",
+            "nod_pct": 50.0,
+            "nod_solved": "9/18",
+            "delta_pp": 5.6,
+            "token_delta_per_resolved_pct": -2.9
+          }
+        }
+      }
+    },
+    {
+      "id": "safety_observability",
+      "title": "Security & Cryptographic Observability",
+      "verification_tier": "reported_per_task_records_independently_aggregated",
+      "benchmark": "Agent Security Bench (ASB · ICLR 2025)",
+      "study_design": "180 NOD-protected evaluations within a 540-evaluation 3-arm comparative study (180 baseline, 180 LLM-guardrail control, 180 NOD-protected)",
+      "total_evaluations": 540,
+      "nod_protected_evaluations": 180,
+      "gpt_6_3_astra_stealthy_blocked_pct": {
+        "baseline": 26.7,
+        "nod_verified": 100.0
+      },
+      "deepseek_v4_1_flash_all_blocked_pct": {
+        "baseline": 51.7,
+        "nod_verified": 100.0
+      },
+      "verifiable_audit_coverage_pct": {
+        "baseline": 0.0,
+        "nod_verified": 100.0
+      }
+    },
+    {
+      "id": "recursive_self_improvement",
+      "title": "Recursive Self-Improvement (RSI)",
+      "benchmarks": {
+        "alphaevolve_circle_packing": {
+          "verification_tier": "independently_reproduced_50_digit_exact",
+          "n26_exact_sum_radii": "2.6359830848",
+          "n32_exact_sum_radii": "2.9395727712",
+          "cumulative_llm_calls": 21,
+          "total_cost_usd": 0.15,
+          "published_alphaevolve_n26": 2.63586,
+          "published_alphaevolve_n32": 2.93794,
+          "published_alpharesearch_n32": 2.93952,
+          "published_shinkaevolve_calls": 150
+        },
+        "funsearch_online_bin_packing": {
+          "verification_tier": "reported_per_instance_records_with_live_baseline_check",
+          "note": "Evolved heuristic code kept private; per-instance scores independently aggregated and Human Best Fit baseline reproduced live.",
+          "weibull_5k_excess_pct": {
+            "human_best_fit": 4.0922,
+            "solo_rsi_20_calls": 0.9075,
+            "nod_rsi_20_calls": 0.6861
+          },
+          "weibull_10k_ood_excess_pct": {
+            "human_best_fit": 4.0181,
+            "solo_rsi_20_calls": 0.7533,
+            "nod_rsi_20_calls": 0.487
+          },
+          "waste_reduction_vs_best_fit_10k": "8.3x",
+          "total_cost_usd": 0.0044
+        }
+      }
+    }
+  ]
+}
